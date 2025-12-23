@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0
+}
+
+body{
+font-family:'Poppins',sans-serif;
+min-height:100vh;
+/* background-color:#b0b0b0; */
+display:flex;
+justify-content:center;
+align-items:center
+}
+
+section{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+background-color:rgb(0, 255, 174);
+/* border-radius :30px;/
+box-shadow:0 20px 40px bla ;); */
+}
+
+.main1{
+width:420px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(14px);
+border-radius:20px;
+padding:30px;
+box-shadow:0 20px 40px rgba(0,0,0,.3)
+}
+.main1 input{
+    width: 250px;
+    height: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px black;
+    color: rgb(10, 10, 10);
+    backdrop-filter:blur(14px);
+    background-color: #ff4b2b;
+   
+    
+}
+.main1 > form > button{
+     
+   
+    font-size: 25px;
+    height: 40px;
+    width: 40px;
+    border-radius: 25%;
+    background : linear-gradient(125deg,orange,rgb(229, 44, 75))
+}
+li button{
+width:35px;
+height: 35px;;
+border:none;
+border-radius:50%;
+cursor:pointer;
+font-size:14px;
+color:#ededed;
+display:flex; 
+ justify-content:center;
+ align-items:center;
+ transition:.3s; 
+ flex-direction: column;
+margin:left;
+}
+.b1{
+    background:linear-gradient(135deg,#0051ff,#0072ff);
+
+
+}
+.b2{
+     background:linear-gradient(135deg,#ff416c,#ff4b2b)  
+}
+li{
+background:rgb(182, 255, 35);
+padding:14px 16px;
+border-radius:14px;
+display:flex;
+align-items:center;
+gap:12px;
+color:#111110;
+box-shadow:0 10px 20px rgba(0,0,0,.25)
+}
+.b1{
+    margin-left: 70px;
+}
+
+form{
+display:flex;
+gap:10px;
+margin-bottom:25px
+}
+
+form input{
+padding:14px 16px;
+border-radius:12px;
+border:none;
+outline:none;
+font-size:15px;
+background:rgba(255,255,255,.15);
+color:hsl(0, 0%, 100%)
+} 
